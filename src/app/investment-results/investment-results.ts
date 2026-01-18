@@ -11,5 +11,5 @@ import { InvestmentService } from '../investment.service';
 export class InvestmentResults {
   private investmentService = inject(InvestmentService);
 
-  results = computed(() => this.investmentService.resultsData());
+  results =  this.investmentService.resultsData.asReadonly();
 }
